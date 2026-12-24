@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/title.gif" width="75%" alt="Hej!">
-</p>
-
 <img align="right" src="assets/banner.png" width="30%" alt="banner">
 
 <p>
