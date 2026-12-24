@@ -34,11 +34,3 @@ me.say_hi()
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
 </p>
-
-<br>
-
-<p align="center">
-  <img src="assets/btn-terminal.gif" width="88" alt="made in a terminal">
-  <img src="assets/btn-construction.gif" width="88" alt="work in progress">
-  <img src="assets/btn-darkmode.gif" width="88" alt="best in dark mode">
-</p>
